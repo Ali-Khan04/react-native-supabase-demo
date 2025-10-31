@@ -14,7 +14,7 @@ export default function IndexScreen() {
 
       <Pressable
         style={styles.button}
-        onPress={() => router.push("/TodoInput")}
+        onPress={() => router.push("/TodoScreen")}
       >
         <Text style={styles.buttonText}>Get Started</Text>
       </Pressable>
